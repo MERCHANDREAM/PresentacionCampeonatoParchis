@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Liga Nacional de Parchís Interclubes · MERCHANDREAM</title>
+<meta name="description" content="Propuesta de patrocinio y activación para El Corte Inglés: la I Liga Nacional de Parchís Interclubes, jugada dentro de sus centros comerciales.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js" defer></script>
+<script src="fichas.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="cellsV" width="26.667" height="13.75" patternUnits="userSpaceOnUse">
+      <path d="M0 0H26.667V13.75" fill="none" stroke="#d9d7d1" stroke-width="1"/>
+    </pattern>
+    <pattern id="cellsH" width="13.75" height="26.667" patternUnits="userSpaceOnUse">
+      <path d="M0 0V26.667H13.75" fill="none" stroke="#d9d7d1" stroke-width="1"/>
+    </pattern>
+    <symbol id="board" viewBox="0 0 300 300">
+      <rect width="300" height="300" rx="18" fill="#fff"/>
+      <rect x="8" y="8" width="96" height="96" rx="12" fill="#fb2d54"/>
+      <rect x="196" y="8" width="96" height="96" rx="12" fill="#1C76F8"/>
+      <rect x="196" y="196" width="96" height="96" rx="12" fill="#34c771"/>
+      <rect x="8" y="196" width="96" height="96" rx="12" fill="#ffd731"/>
+      <circle cx="56" cy="56" r="30" fill="#fff" opacity=".9"/>
+      <circle cx="244" cy="56" r="30" fill="#fff" opacity=".9"/>
+      <circle cx="244" cy="244" r="30" fill="#fff" opacity=".9"/>
+      <circle cx="56" cy="244" r="30" fill="#fff" opacity=".9"/>
+      <rect x="110" y="0" width="80" height="110" fill="url(#cellsV)"/>
+      <rect x="110" y="190" width="80" height="110" fill="url(#cellsV)"/>
+      <rect x="0" y="110" width="110" height="80" fill="url(#cellsH)"/>
+      <rect x="190" y="110" width="110" height="80" fill="url(#cellsH)"/>
+      <rect x="136.67" y="13.75" width="26.67" height="96.25" fill="#1C76F8" opacity=".85"/>
+      <rect x="190" y="136.67" width="96.25" height="26.67" fill="#34c771" opacity=".85"/>
+      <rect x="136.67" y="190" width="26.67" height="96.25" fill="#ffd731" opacity=".9"/>
+      <rect x="13.75" y="136.67" width="96.25" height="26.67" fill="#fb2d54" opacity=".85"/>
+      <path d="M110 110H190L150 150Z" fill="#1C76F8"/>
+      <path d="M190 110V190L150 150Z" fill="#34c771"/>
+      <path d="M190 190H110L150 150Z" fill="#ffd731"/>
+      <path d="M110 190V110L150 150Z" fill="#fb2d54"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="MERCHANDREAM, volver al inicio">
+    <img src="assets/logo.png" alt="" width="36" height="33">
+    <span>MERCHANDREAM</span>
+  </a>
+  <p class="topbar__tag">Propuesta para El Corte Inglés</p>
+  <p class="topbar__count"><span id="current">01</span> / <span id="total">12</span></p>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+</header>
+
+<nav class="dots" aria-label="Diapositivas">
+  <a href="#inicio" aria-label="Inicio"></a>
+  <a href="#oportunidad" aria-label="La oportunidad"></a>
+  <a href="#punto-fuerte" aria-label="El punto fuerte"></a>
+  <a href="#motor" aria-label="Motor de visitas"></a>
+  <a href="#fases" aria-label="Tres fases"></a>
+  <a href="#horas-valle" aria-label="Horas valle"></a>
+  <a href="#proyeccion" aria-label="Proyección nacional"></a>
+  <a href="#retorno" aria-label="Retorno en punto de venta"></a>
+  <a href="#diferenciacion" aria-label="Diferenciación"></a>
+  <a href="#participar" aria-label="Cómo participar"></a>
+  <a href="#clubes" aria-label="Clubes participantes"></a>
+  <a href="#proximos-pasos" aria-label="Próximos pasos"></a>
+</nav>
+
+<main>
+
+  <!-- 01 Portada -->
+  <section class="slide hero" id="inicio">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow a" style="--i:0">Propuesta de patrocinio y activación · El Corte Inglés</p>
+        <h1 class="display a" style="--i:1">I Liga Nacional de <span class="accent">Parchís</span> Interclubes</h1>
+        <p class="lead a" style="--i:2">Miles de jugadores fieles, directamente en el corazón de sus centros comerciales.</p>
+        <a class="link a" style="--i:3" href="#oportunidad">Descubrir la propuesta <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero__art a" style="--i:2">
+        <svg class="board" viewBox="0 0 300 300" role="img" aria-label="Tablero de parchís con fichas de los cuatro colores">
+          <use href="#board"/>
+          <g class="piece p1"><circle cx="244" cy="56" r="16" fill="#1C76F8" stroke="#fff" stroke-width="4"/></g>
+          <g class="piece p2"><circle cx="244" cy="244" r="16" fill="#34c771" stroke="#fff" stroke-width="4"/></g>
+          <g class="piece p3"><circle cx="56" cy="244" r="16" fill="#ffd731" stroke="#fff" stroke-width="4"/></g>
+          <g class="piece p4"><circle cx="56" cy="56" r="16" fill="#fb2d54" stroke="#fff" stroke-width="4"/></g>
+        </svg>
+      </div>
+    </div>
+    <p class="scroll-hint a" style="--i:4" aria-hidden="true">Desliza <span>↓</span></p>
+  </section>
+
+  <!-- 02 Oportunidad -->
+  <section class="slide" id="oportunidad">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>01</b> La oportunidad estratégica</p>
+      <h2 class="title a" style="--i:1">Un público fiel que busca puntos de encuentro.</h2>
+      <div class="grid g2">
+        <article class="card a" style="--i:2">
+          <span class="chip chip--blue" aria-hidden="true"></span>
+          <h3>Comunidad muy activa</h3>
+          <p>Clubes locales organizados en toda España que compiten con alta asistencia.</p>
+        </article>
+        <article class="card a" style="--i:3">
+          <span class="chip chip--green" aria-hidden="true"></span>
+          <h3>Perfil de alto valor comercial</h3>
+          <p>Público adulto y sénior, con disponibilidad horaria y alta capacidad adquisitiva.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Punto fuerte -->
+  <section class="slide slide--tint" id="punto-fuerte">
+    <div class="wrap center">
+      <p class="label a" style="--i:0"><b>02</b> El punto fuerte del proyecto</p>
+      <h2 class="kicker a" style="--i:1">Tráfico presencial garantizado en tienda</h2>
+      <p class="mega a" style="--i:2"><span class="count" data-count="100">100</span>%</p>
+      <p class="lead a" style="--i:3">de las partidas oficiales se juegan dentro de sus centros comerciales.</p>
+    </div>
+  </section>
+
+  <!-- 04 Motor de visitas -->
+  <section class="slide" id="motor">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>03</b> Motor de visitas</p>
+      <h2 class="title a" style="--i:1">Convertimos jugadores en clientes.</h2>
+      <div class="grid g3">
+        <article class="card a" style="--i:2">
+          <span class="num">01</span>
+          <h3>Inscripción presencial</h3>
+          <p>Posibilidad de registro obligatorio en el punto de atención al cliente.</p>
+        </article>
+        <article class="card a" style="--i:3">
+          <span class="num">02</span>
+          <h3>Varias jornadas</h3>
+          <p>Visitas recurrentes durante días consecutivos.</p>
+        </article>
+        <article class="card a" style="--i:4">
+          <span class="num">03</span>
+          <h3>Premios en tarjeta</h3>
+          <p>Parte de los premios se consume directamente en sus propios departamentos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Fases -->
+  <section class="slide" id="fases">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>04</b> Arquitectura del campeonato</p>
+      <h2 class="title a" style="--i:1">Tres fases de activación comercial.</h2>
+      <ol class="steps">
+        <li class="step a" style="--i:2; --c:#fb2d54">
+          <span class="step__dot">1</span>
+          <h3>Captación</h3>
+          <p>Inscripción de cada jugador.</p>
+        </li>
+        <li class="step a" style="--i:3; --c:#1C76F8">
+          <span class="step__dot">2</span>
+          <h3>Eliminatorias locales</h3>
+          <p>Entre los clubes participantes. Sale un campeón por club.</p>
+        </li>
+        <li class="step a" style="--i:4; --c:#34c771">
+          <span class="step__dot">3</span>
+          <h3>Gran final</h3>
+          <p>Evento nacional en una sede emblemática: los campeones de cada club compiten por la corona.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 06 Horas valle -->
+  <section class="slide slide--tint" id="horas-valle">
+    <div class="wrap split">
+      <div>
+        <p class="label a" style="--i:0"><b>05</b> Dinamización de espacios</p>
+        <h2 class="title a" style="--i:1">Rentabilizamos las horas valle.</h2>
+        <ul class="ticks">
+          <li class="a" style="--i:2">Actividad en días laborables <span class="tag">En estudio</span></li>
+          <li class="a" style="--i:3">Partidas programadas en las zonas que más interesen al promotor.</li>
+          <li class="a" style="--i:4">Impulso inmediato al consumo.</li>
+        </ul>
+      </div>
+      <div class="week a" style="--i:3" role="img" aria-label="Semana con actividad de lunes a viernes">
+        <span class="on">L</span><span class="on">M</span><span class="on">X</span><span class="on">J</span><span class="on">V</span><span>S</span><span>D</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Proyección -->
+  <section class="slide" id="proyeccion">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>06</b> Proyección nacional</p>
+      <h2 class="title a" style="--i:1">Alcance en toda la red comercial española.</h2>
+      <div class="grid g3 stats">
+        <div class="stat a" style="--i:2">
+          <p class="stat__n"><span class="count" data-count="40">40</span>+</p>
+          <p class="stat__t">Centros sede</p>
+          <p>En las principales capitales españolas.</p>
+        </div>
+        <div class="stat a" style="--i:3">
+          <p class="stat__n"><span class="count" data-count="320">320</span></p>
+          <p class="stat__t">Clubes invitados</p>
+          <p>Asociaciones y peñas locales.</p>
+        </div>
+        <div class="stat a" style="--i:4">
+          <p class="stat__n"><span class="count" data-count="15000">15.000</span></p>
+          <p class="stat__t">Visitas directas</p>
+          <p>Jugadores y acompañantes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 Retorno -->
+  <section class="slide" id="retorno">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>07</b> Retorno en punto de venta</p>
+      <h2 class="title a" style="--i:1">Impacto comercial en cada jornada.</h2>
+      <p class="note a" style="--i:2">Porcentaje de asistentes que…</p>
+      <ul class="bars">
+        <li class="a" style="--i:2">
+          <p class="bars__head"><span><b>Consume</b> en cafetería y hostelería</span><span class="bars__v"><span class="count" data-count="88">88</span>%</span></p>
+          <span class="bar"><span style="--v:.88"></span></span>
+        </li>
+        <li class="a" style="--i:3">
+          <p class="bars__head"><span><b>Compra</b> en supermercado y alimentación</span><span class="bars__v"><span class="count" data-count="64">64</span>%</span></p>
+          <span class="bar"><span style="--v:.64"></span></span>
+        </li>
+        <li class="a" style="--i:4">
+          <p class="bars__head"><span><b>Compra</b> en moda, hogar y regalos</span><span class="bars__v"><span class="count" data-count="42">42</span>%</span></p>
+          <span class="bar"><span style="--v:.42"></span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 09 Diferenciación -->
+  <section class="slide slide--tint" id="diferenciacion">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>08</b> Diferenciación</p>
+      <h2 class="title a" style="--i:1">Patrocinio tradicional frente a activación en tienda.</h2>
+      <div class="grid g2 versus">
+        <article class="card card--muted a" style="--i:2">
+          <h3>Patrocinio externo habitual</h3>
+          <ul class="xlist">
+            <li><b>Visibilidad pasiva.</b> Solo un logotipo en la cartelería.</li>
+            <li><b>Sin tráfico.</b> El evento ocurre lejos del centro.</li>
+            <li><b>Impacto puntual.</b> Un único fin de semana al año.</li>
+          </ul>
+        </article>
+        <article class="card card--brand a" style="--i:3">
+          <h3>Liga Parchís El Corte Inglés</h3>
+          <ul class="vlist">
+            <li><b>Tráfico real.</b> Miles de jugadores cruzan sus puertas.</li>
+            <li><b>Fidelización.</b> Recurrencia semanal durante todo el trimestre.</li>
+            <li><b>Conversión directa.</b> Premios canjeables en sus tiendas.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 Cómo participar -->
+  <section class="slide" id="participar">
+    <div class="wrap split split--art">
+      <div>
+        <p class="label a" style="--i:0"><b>09</b> Cómo participar</p>
+        <h2 class="title a" style="--i:1">Un tablero, una entrada a la liga.</h2>
+        <dl class="facts">
+          <div class="a" style="--i:2"><dt>Inscripción</dt><dd>Cada jugador compra un parchís personalizado con los emblemas de los clubes participantes.</dd></div>
+          <div class="a" style="--i:3"><dt>Dónde comprar</dt><dd>Tiendas oficiales de cada club y El Corte Inglés, en tienda y online.</dd></div>
+          <div class="a" style="--i:4"><dt>Premios</dt><dd>En la fase local y en la fase final.</dd></div>
+        </dl>
+      </div>
+      <figure class="product a" style="--i:2">
+        <svg class="board board--tilt" viewBox="0 0 300 300" aria-hidden="true"><use href="#board"/></svg>
+        <figcaption>
+          <span class="price">45 €</span>
+          <span>Tablero de 50 × 50 cm · MDF · marco de madera</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 11 Clubes -->
+  <section class="slide slide--tall" id="clubes">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>10</b> Posibles equipos participantes</p>
+      <h2 class="title title--sm a" style="--i:1">Una afición enorme detrás de cada club.</h2>
+      <div class="totals a" style="--i:2">
+        <div><p class="stat__n"><span class="count" data-count="432347">432.347</span></p><p class="stat__t">Socios</p></div>
+        <div><p class="stat__n"><span class="count" data-count="1612">1.612</span></p><p class="stat__t">Peñas</p></div>
+        <div><p class="stat__n"><span class="count" data-count="101130000">101.130.000</span></p><p class="stat__t">Seguidores en redes</p></div>
+        <div class="totals__min"><p class="stat__n"><span class="count" data-count="10113">10.113</span></p><p class="stat__t">Participantes mínimos</p><p>El 0,01 % de sus seguidores. Cada participante suele venir con 3 o 4 acompañantes.</p></div>
+      </div>
+      <ul class="clubs a" style="--i:3">
+        <li><b>Sporting de Gijón</b><span>24.857 socios · 167 peñas</span><span>+2 M seguidores</span></li>
+        <li><b>Real Oviedo</b><span>27.000 socios · 93 peñas</span><span>+2,6 M seguidores</span></li>
+        <li><b>Racing Santander</b><span>25.051 socios · 26 peñas</span><span>+2,4 M seguidores</span></li>
+        <li><b>Celta de Vigo</b><span>43.000 socios · 132 peñas</span><span>13 M seguidores</span></li>
+        <li><b>Alavés / Baskonia</b><span>25.000 socios · 21 peñas</span><span>3 M seguidores</span></li>
+        <li><b>UD Las Palmas</b><span>25.214 socios · 34 peñas</span><span>9 M seguidores</span></li>
+        <li><b>Leganés</b><span>10.856 socios · 17 peñas</span><span>7 M seguidores</span></li>
+        <li><b>Albacete Balompié</b><span>12.400 socios · 19 peñas</span><span>+1 M seguidores</span></li>
+        <li><b>Mirandés</b><span>3.229 socios · 6 peñas</span><span>+1,8 M seguidores</span></li>
+        <li><b>Málaga CF</b><span>26.550 socios · 45 peñas</span><span>4 M seguidores</span></li>
+        <li><b>UD Levante</b><span>19.500 socios · 58 peñas</span><span>4,6 M seguidores</span></li>
+        <li><b>RCD Espanyol</b><span>36.430 socios · 127 peñas</span><span>12 M seguidores</span></li>
+        <li><b>Real Valladolid</b><span>20.613 socios · 63 peñas</span><span>8,5 M seguidores</span></li>
+        <li><b>Real Zaragoza</b><span>23.500 socios · 161 peñas</span><span>+1,5 M seguidores</span></li>
+        <li><b>Burgos CF</b><span>9.025 socios · 36 peñas</span><span>+2 M seguidores</span></li>
+        <li><b>Castellón CF</b><span>13.720 socios · 82 peñas</span><span>+200.000 seguidores</span></li>
+        <li><b>Cultural</b><span>10.174 socios · 14 peñas</span><span>+100.000 seguidores</span></li>
+        <li><b>Athletic</b><span>43.835 socios · 475 peñas</span><span>+15 M seguidores</span></li>
+        <li><b>Villarreal</b><span>19.000 socios · 36 peñas</span><span>+10 M seguidores</span></li>
+        <li><b>UCAM Murcia</b><span>6.000 socios</span><span>+350.000 seguidores</span></li>
+        <li><b>Granollers</b><span>1.200 socios</span><span>+35.000 seguidores</span></li>
+        <li><b>Villa de Aranda</b><span>2.500 socios</span><span>+10.000 seguidores</span></li>
+        <li><b>Balonmano Nava</b><span>1.000 socios</span><span>+3.000 seguidores</span></li>
+        <li><b>Breogán</b><span>5.600 socios</span><span>+60.000 seguidores</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 12 Cierre -->
+  <section class="slide hero hero--end" id="proximos-pasos">
+    <div class="wrap">
+      <p class="label a" style="--i:0"><b>11</b> Próximos pasos</p>
+      <h2 class="display a" style="--i:1">Llenemos de vida y clientes sus <span class="accent">centros.</span></h2>
+      <p class="lead a" style="--i:2">Seleccionemos juntos los centros piloto para arrancar esta temporada.</p>
+      <div class="cta a" style="--i:3">
+        <a class="btn" href="mailto:direccion.general@merchandream.es?subject=Liga%20Nacional%20de%20Parch%C3%ADs%20Interclubes">Hablemos</a>
+        <a class="link" href="https://www.merchandream.es" rel="noopener">www.merchandream.es <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="sign a" style="--i:4"><img src="assets/logo.png" alt="" width="28" height="26"> MERCHANDREAM · Tu marca, nuestra inspiración · <a href="https://merchandream.es/legal" rel="noopener">Aviso legal</a> · <a href="https://merchandream.es/privacy" rel="noopener">Privacidad</a></p>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
