@@ -53,7 +53,8 @@ img, svg { display: block; }
 .center { text-align: center; }
 
 .label { display: flex; gap: 10px; align-items: baseline; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--blue-ink); margin-bottom: clamp(14px, 2.5vh, 24px); }
-.label b { font-variant-numeric: tabular-nums; }
+.label b { font-variant-numeric: tabular-nums; font-weight: 500; }
+.label b::after { content: "/"; margin-left: 10px; opacity: .45; } /* que "10 Posibles equipos" no se lea como cantidad */
 .center .label { justify-content: center; }
 .eyebrow { font-size: clamp(12px, 1vw + 4px, 14px); letter-spacing: .08em; text-transform: uppercase; color: var(--blue-ink); margin-bottom: 20px; }
 
